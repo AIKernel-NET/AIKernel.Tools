@@ -20,7 +20,7 @@
     <PackageReference Include="AIKernel.Core" Version="[$(AIKernelCorePackageVersion)]" />
     <PackageReference Include="AIKernel.Dtos" Version="$(AIKernelPackageVersion)" />
     <PackageReference Include="AIKernel.Enums" Version="$(AIKernelPackageVersion)" />
-    <PackageReference Include="AIKernel.Hosting" Version="[$(AIKernelCorePackageVersion)]" />
+    <PackageReference Include="AIKernel.Hosting" Version="[0.3.1.1]" />
     <PackageReference Include="AIKernel.Providers.Standard" Version="[$(AIKernelProviderPackageVersion)]" />
     <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="10.0.8" />
     <ProjectReference Include="..\AIKernel.Tools.Capability.RomStorage\AIKernel.Tools.Capability.RomStorage.csproj" />

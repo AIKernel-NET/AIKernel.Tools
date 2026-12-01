@@ -50,7 +50,7 @@ AIKernel.Control、provider-specific driver は AIKernel.Providers が所有し�
 CLI tool を install し、最小の 4 つの check を実行します。
 
 ```bash
-dotnet tool install -g AIKernel.Tools.CLI --version 0.1.3
+dotnet tool install -g AIKernel.Tools.CLI --version 0.3.0.1
 
 aik runtime ping
 aik system info
@@ -272,17 +272,17 @@ external provider は deterministic な manifest file から load されます�
 .NET CLI tool として install する場合:
 
 ```bash
-dotnet tool install -g AIKernel.Tools.CLI --version 0.1.3
+dotnet tool install -g AIKernel.Tools.CLI --version 0.3.0.1
 ```
 
 .NET host では NuGet package を使用します。
 
 ```bash
-dotnet add package AIKernel.Tools.Instrumentation --version 0.1.3
-dotnet add package AIKernel.Tools.Capability.RomStorage --version 0.1.3
-dotnet add package AIKernel.Tools.Inspectors.ChatHistoryScraper --version 0.1.3
-dotnet add package AIKernel.Tools.Inspectors.KernelClock --version 0.1.3
-dotnet add package AIKernel.Tools.Inspectors.Vfs --version 0.1.3
+dotnet add package AIKernel.Tools.Instrumentation --version 0.3.0.1
+dotnet add package AIKernel.Tools.Capability.RomStorage --version 0.3.0.1
+dotnet add package AIKernel.Tools.Inspectors.ChatHistoryScraper --version 0.3.0.1
+dotnet add package AIKernel.Tools.Inspectors.KernelClock --version 0.3.0.1
+dotnet add package AIKernel.Tools.Inspectors.Vfs --version 0.3.0.1
 ```
 
 Python host では PyPI package を使用します。

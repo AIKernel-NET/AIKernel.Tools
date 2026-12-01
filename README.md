@@ -71,7 +71,7 @@ Release notes:
 Install the CLI tool, then run the four smallest checks:
 
 ```bash
-dotnet tool install -g AIKernel.Tools.CLI --version 0.1.3
+dotnet tool install -g AIKernel.Tools.CLI --version 0.3.0.1
 
 aik runtime ping
 aik system info
@@ -306,17 +306,17 @@ manifest looks like this:
 For the CLI:
 
 ```bash
-dotnet tool install -g AIKernel.Tools.CLI --version 0.1.3
+dotnet tool install -g AIKernel.Tools.CLI --version 0.3.0.1
 ```
 
 For .NET hosts:
 
 ```bash
-dotnet add package AIKernel.Tools.Instrumentation --version 0.1.3
-dotnet add package AIKernel.Tools.Capability.RomStorage --version 0.1.3
-dotnet add package AIKernel.Tools.Inspectors.ChatHistoryScraper --version 0.1.3
-dotnet add package AIKernel.Tools.Inspectors.KernelClock --version 0.1.3
-dotnet add package AIKernel.Tools.Inspectors.Vfs --version 0.1.3
+dotnet add package AIKernel.Tools.Instrumentation --version 0.3.0.1
+dotnet add package AIKernel.Tools.Capability.RomStorage --version 0.3.0.1
+dotnet add package AIKernel.Tools.Inspectors.ChatHistoryScraper --version 0.3.0.1
+dotnet add package AIKernel.Tools.Inspectors.KernelClock --version 0.3.0.1
+dotnet add package AIKernel.Tools.Inspectors.Vfs --version 0.3.0.1
 ```
 
 For Python hosts:
