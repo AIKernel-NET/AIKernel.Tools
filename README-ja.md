@@ -1,15 +1,15 @@
 # AIKernel.Tools
 
-`AIKernel.Kernel` 0.1.4 は Windows x64 と Linux x64 向けの CUDA Driver を同梱します。実行時に必要なネイティブ依存は NVIDIA ドライバのみです。[検証手順](docs/cli/cuda-driver-verification.md)では `aik gpu verify-native --provider cuda-driver` を使います。
+Toolsの現行パッケージと [`aik` CLI](https://www.nuget.org/packages/AIKernel.Tools.CLI/0.3.0.1) は `0.3.0.1` です。
+
+`AIKernel.Kernel` 0.3.0.1 は Windows x64 と Linux x64 向けの CUDA Driver を同梱します。実行時に必要なネイティブ依存は NVIDIA ドライバのみです。[検証手順](docs/cli/cuda-driver-verification.md)では `aik gpu verify-native --provider cuda-driver` を使います。
 
 [English README](README.md)
 
 AIKernel.Tools は、AIKernel の公式 tools、CLI、inspectors、instrumentation
 のためのワークスペースです。
 
-AIKernel.Tools は、AIKernel 0.1.3 prototype validation line
-validation phase に参加します。公開済みの AIKernel.NET contract packages と
-AIKernel.Core runtime を、instrumentation utility と developer tools から検証します。
+Tools は AIKernel.NET の共有契約と AIKernel.Core のランタイムを利用します。
 
 AIOS SDK において、AIKernel.Tools は observability / instrumentation layer です。
 CLI operation、replay、inspector、canonical formatting、operator workflow を提供し、

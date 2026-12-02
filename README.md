@@ -1,16 +1,15 @@
 # AIKernel.Tools
 
-`AIKernel.Kernel` 0.1.4 bundles the CUDA Driver for Windows x64 and Linux x64. The NVIDIA driver is its only native runtime prerequisite. Verify it with `aik gpu verify-native --provider cuda-driver`. See the [verification guide](docs/cli/cuda-driver-verification.md).
+The current Tools packages and the [`aik` CLI](https://www.nuget.org/packages/AIKernel.Tools.CLI/0.3.0.1) are `0.3.0.1`.
+
+`AIKernel.Kernel` 0.3.0.1 bundles the CUDA Driver for Windows x64 and Linux x64. The NVIDIA driver is its only native runtime prerequisite. Verify it with `aik gpu verify-native --provider cuda-driver`. See the [verification guide](docs/cli/cuda-driver-verification.md).
 
 [日本語 README](README-ja.md)
 
 AIKernel.Tools is the official tools, CLI, inspectors, and instrumentation
 workspace for AIKernel.
 
-AIKernel.Tools participates in the AIKernel 0.1.3 prototype validation line
-scheduled for 2026-06-16. It validates that instrumentation utilities and
-developer tools can consume the published AIKernel.NET contract packages and
-AIKernel.Core runtime without owning runtime, provider, or contract definitions.
+Tools uses the shared AIKernel.NET contracts and the AIKernel.Core runtime.
 
 In the AIOS SDK, AIKernel.Tools is the observability and instrumentation layer.
 It provides CLI operations, replay, inspectors, canonical formatting, and
