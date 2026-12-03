@@ -51,6 +51,7 @@ public static class Program
             "chronos" => ClockCommand.Run(rest),
             "replay" => ClockCommand.Run(rest),
             "runtime" => RuntimeCommand.Run(rest),
+            "monolith" => MonolithCommand.Run(rest),
             "system" => SystemCommand.Run(rest),
             "capabilities" => CapabilityCommand.Run(rest),
             "skills" => SkillCommand.Run(rest),

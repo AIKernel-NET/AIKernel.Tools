@@ -34,6 +34,7 @@ Commands:
   chronos     Alias for timeline inspection
   replay      Alias for timeline inspection
   runtime     Invoke standard runtime capabilities
+  monolith    Edit the local Monolith configuration
   system      Inspect standard provider system metadata
   capabilities
               List or invoke standard capability modules
