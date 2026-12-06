@@ -62,3 +62,5 @@ Python は契約境界に留まり、実装は設定された tooling runtime �
 wheel は `AIKernel.Tools.Instrumentation.dll`、
 `AIKernel.Tools.Capability.RomStorage.dll`、inspector assemblies、AIKernel.NET
 contract assemblies、AIKernel.Core dependencies、`ChatHistoryProvider.dll` を同梱します。
+
+Git からの初回ビルドでは、NuGet.org から管理 DLL を取得して SHA-256 を照合します。このディレクトリで直接テストを実行する場合は、先に `python restore_managed.py` を実行してください。公開済み wheel とソース配布には DLL が同梱されています。

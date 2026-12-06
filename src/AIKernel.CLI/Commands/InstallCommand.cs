@@ -177,6 +177,7 @@ public static class InstallCommand
         Console.WriteLine("""
 AIKernel install commands
 Usage:
+  aik install <source/package|package>:<version|last>
   aik install provider <name> [--dir ./providers] [--source ../AIKernel.Providers]
 
 Examples:

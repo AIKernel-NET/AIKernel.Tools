@@ -1,0 +1,395 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v11.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v11.0": {
+      "Bundle/0.4.0": {
+        "dependencies": {
+          "AIKernel.Abstractions": "0.4.0",
+          "AIKernel.Common": "0.4.0",
+          "AIKernel.Core": "0.4.0",
+          "AIKernel.Dtos": "0.4.0",
+          "AIKernel.Enums": "0.4.0",
+          "AIKernel.Providers.ChatHistory": "0.4.0",
+          "AIKernel.Tools.Capability.RomStorage": "0.4.0",
+          "AIKernel.Tools.Inspectors.ChatHistoryScraper": "0.4.0",
+          "AIKernel.Tools.Inspectors.KernelClock": "0.4.0",
+          "AIKernel.Tools.Inspectors.Vfs": "0.4.0",
+          "AIKernel.Tools.Instrumentation": "0.4.0"
+        },
+        "runtime": {
+          "Bundle.dll": {}
+        }
+      },
+      "AIKernel.Abstractions/0.4.0": {
+        "dependencies": {
+          "AIKernel.Dtos": "0.4.0",
+          "AIKernel.Enums": "0.4.0"
+        },
+        "runtime": {
+          "lib/net11.0/AIKernel.Abstractions.dll": {
+            "assemblyVersion": "0.4.0.0",
+            "fileVersion": "0.4.0.0",
+            "localPath": "AIKernel.Abstractions.dll"
+          }
+        }
+      },
+      "AIKernel.Common/0.4.0": {
+        "runtime": {
+          "lib/net11.0/AIKernel.Common.dll": {
+            "assemblyVersion": "0.4.0.0",
+            "fileVersion": "0.4.0.0",
+            "localPath": "AIKernel.Common.dll"
+          }
+        }
+      },
+      "AIKernel.Core/0.4.0": {
+        "dependencies": {
+          "AIKernel.Abstractions": "0.4.0",
+          "AIKernel.Common": "0.4.0",
+          "AIKernel.Dtos": "0.4.0",
+          "AIKernel.Enums": "0.4.0",
+          "Microsoft.Extensions.Http": "10.0.8",
+          "Microsoft.Extensions.Options.ConfigurationExtensions": "10.0.8",
+          "YamlDotNet": "18.0.0"
+        },
+        "runtime": {
+          "lib/net11.0/AIKernel.Core.dll": {
+            "assemblyVersion": "0.4.0.0",
+            "fileVersion": "0.4.0.0",
+            "localPath": "AIKernel.Core.dll"
+          }
+        }
+      },
+      "AIKernel.Dtos/0.4.0": {
+        "dependencies": {
+          "AIKernel.Enums": "0.4.0"
+        },
+        "runtime": {
+          "lib/net11.0/AIKernel.Dtos.dll": {
+            "assemblyVersion": "0.4.0.0",
+            "fileVersion": "0.4.0.0",
+            "localPath": "AIKernel.Dtos.dll"
+          }
+        }
+      },
+      "AIKernel.Enums/0.4.0": {
+        "runtime": {
+          "lib/net11.0/AIKernel.Enums.dll": {
+            "assemblyVersion": "0.4.0.0",
+            "fileVersion": "0.4.0.0",
+            "localPath": "AIKernel.Enums.dll"
+          }
+        }
+      },
+      "AIKernel.Providers.ChatHistory/0.4.0": {
+        "dependencies": {
+          "AIKernel.Abstractions": "0.4.0",
+          "AIKernel.Common": "0.4.0",
+          "AIKernel.Core": "0.4.0",
+          "AIKernel.Dtos": "0.4.0",
+          "AIKernel.Enums": "0.4.0"
+        },
+        "runtime": {
+          "lib/net11.0/ChatHistoryProvider.dll": {
+            "assemblyVersion": "0.4.0.0",
+            "fileVersion": "0.4.0.0",
+            "localPath": "ChatHistoryProvider.dll"
+          }
+        }
+      },
+      "AIKernel.Tools.Capability.RomStorage/0.4.0": {
+        "dependencies": {
+          "AIKernel.Core": "0.4.0",
+          "AIKernel.Dtos": "0.4.0",
+          "AIKernel.Enums": "0.4.0"
+        },
+        "runtime": {
+          "lib/net11.0/AIKernel.Tools.Capability.RomStorage.dll": {
+            "assemblyVersion": "0.4.0.0",
+            "fileVersion": "0.4.0.0",
+            "localPath": "AIKernel.Tools.Capability.RomStorage.dll"
+          }
+        }
+      },
+      "AIKernel.Tools.Inspectors.ChatHistoryScraper/0.4.0": {
+        "dependencies": {
+          "AIKernel.Common": "0.4.0",
+          "AIKernel.Providers.ChatHistory": "0.4.0"
+        },
+        "runtime": {
+          "lib/net11.0/AIKernel.Tools.Inspectors.ChatHistoryScraper.dll": {
+            "assemblyVersion": "0.4.0.0",
+            "fileVersion": "0.4.0.0",
+            "localPath": "AIKernel.Tools.Inspectors.ChatHistoryScraper.dll"
+          }
+        }
+      },
+      "AIKernel.Tools.Inspectors.KernelClock/0.4.0": {
+        "runtime": {
+          "lib/net11.0/AIKernel.Tools.Inspectors.KernelClock.dll": {
+            "assemblyVersion": "0.4.0.0",
+            "fileVersion": "0.4.0.0",
+            "localPath": "AIKernel.Tools.Inspectors.KernelClock.dll"
+          }
+        }
+      },
+      "AIKernel.Tools.Inspectors.Vfs/0.4.0": {
+        "dependencies": {
+          "AIKernel.Common": "0.4.0"
+        },
+        "runtime": {
+          "lib/net11.0/AIKernel.Tools.Inspectors.Vfs.dll": {
+            "assemblyVersion": "0.4.0.0",
+            "fileVersion": "0.4.0.0",
+            "localPath": "AIKernel.Tools.Inspectors.Vfs.dll"
+          }
+        }
+      },
+      "AIKernel.Tools.Instrumentation/0.4.0": {
+        "dependencies": {
+          "AIKernel.Common": "0.4.0"
+        },
+        "runtime": {
+          "lib/net11.0/AIKernel.Tools.Instrumentation.dll": {
+            "assemblyVersion": "0.4.0.0",
+            "fileVersion": "0.4.0.0",
+            "localPath": "AIKernel.Tools.Instrumentation.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Configuration/10.0.8": {
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.Configuration.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.826.23019",
+            "localPath": "Microsoft.Extensions.Configuration.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Configuration.Binder/10.0.8": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration": "10.0.8"
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.Configuration.Binder.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.826.23019",
+            "localPath": "Microsoft.Extensions.Configuration.Binder.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.DependencyInjection/10.0.8": {
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.DependencyInjection.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.826.23019",
+            "localPath": "Microsoft.Extensions.DependencyInjection.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Diagnostics/10.0.8": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration": "10.0.8",
+          "Microsoft.Extensions.Options.ConfigurationExtensions": "10.0.8"
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.Diagnostics.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.826.23019",
+            "localPath": "Microsoft.Extensions.Diagnostics.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Http/10.0.8": {
+        "dependencies": {
+          "Microsoft.Extensions.Diagnostics": "10.0.8",
+          "Microsoft.Extensions.Logging": "10.0.8"
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.Http.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.826.23019",
+            "localPath": "Microsoft.Extensions.Http.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Logging/10.0.8": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection": "10.0.8"
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.Logging.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.826.23019",
+            "localPath": "Microsoft.Extensions.Logging.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Options.ConfigurationExtensions/10.0.8": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration.Binder": "10.0.8"
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.Options.ConfigurationExtensions.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.826.23019",
+            "localPath": "Microsoft.Extensions.Options.ConfigurationExtensions.dll"
+          }
+        }
+      },
+      "YamlDotNet/18.0.0": {
+        "runtime": {
+          "lib/net10.0/YamlDotNet.dll": {
+            "assemblyVersion": "18.0.0.0",
+            "fileVersion": "18.0.0.0",
+            "localPath": "YamlDotNet.dll"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Bundle/0.4.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "AIKernel.Abstractions/0.4.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-PFSQCJnzL/Vq+1h15/R74B2xxqMNoSzJR1boO18lwprzkNMWukeCYoHD4S90D43cWEM0xtotLkAqf5sC9PCw8Q==",
+      "path": "aikernel.abstractions/0.4.0",
+      "hashPath": "aikernel.abstractions.0.4.0.nupkg.sha512"
+    },
+    "AIKernel.Common/0.4.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-zdr0+7tdRgIkVzG7LYvvq0L9YGqaNVGiESQ0tWpu4/1fJR54QnQ3OK5/4nN7sOqjc2zWXqvOTGoQbcqYqmdjGA==",
+      "path": "aikernel.common/0.4.0",
+      "hashPath": "aikernel.common.0.4.0.nupkg.sha512"
+    },
+    "AIKernel.Core/0.4.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-NDYbK8v5IRaJKvOtmvAFCPE3gh+FSH8CVd7w7EtLtWxuThFVEeTa3k1nMkCCeWPRAkLkqF0sL4evT4azugyN6Q==",
+      "path": "aikernel.core/0.4.0",
+      "hashPath": "aikernel.core.0.4.0.nupkg.sha512"
+    },
+    "AIKernel.Dtos/0.4.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-3ox7LYkA/HUKsHjZm1KhbC1e8kzrparImhyCmxwh0H0plnJjb5m0xJnBMXvUdkoskly6HtMYDtFDZsClf1vwoA==",
+      "path": "aikernel.dtos/0.4.0",
+      "hashPath": "aikernel.dtos.0.4.0.nupkg.sha512"
+    },
+    "AIKernel.Enums/0.4.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-jc9eg6vZhI9oWT2IrkZ+kDt98PKszVdc/rMwJZpCWPFyUwIVQJhvYMPV5htJA/U9Iqfzcvcva1g0xaBTE7moQw==",
+      "path": "aikernel.enums/0.4.0",
+      "hashPath": "aikernel.enums.0.4.0.nupkg.sha512"
+    },
+    "AIKernel.Providers.ChatHistory/0.4.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-kJHIhH3zcDwVyQLGlycWJBahe71vra54TdAsFvoKjA68joKxxCPLCL3U3IwUv3oTQlWnzuiUq1qxZnbZjdRABQ==",
+      "path": "aikernel.providers.chathistory/0.4.0",
+      "hashPath": "aikernel.providers.chathistory.0.4.0.nupkg.sha512"
+    },
+    "AIKernel.Tools.Capability.RomStorage/0.4.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-QCPAjzqMh72Tu1WfyPmL7b94A4pnofrWGTGs18nJqH7Yc6ioJAKTfHaZ02LfE7kEYs78b/3bXKnvQzCPfSEANg==",
+      "path": "aikernel.tools.capability.romstorage/0.4.0",
+      "hashPath": "aikernel.tools.capability.romstorage.0.4.0.nupkg.sha512"
+    },
+    "AIKernel.Tools.Inspectors.ChatHistoryScraper/0.4.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-nd47hx8yhQ8fj3kmcJQMJ9OA/vc3GrDVpjNKo9lL96hEj9XHX9Q4yjDnx8rPuGnbr0kga2sEJQnJG4ma4B3N+A==",
+      "path": "aikernel.tools.inspectors.chathistoryscraper/0.4.0",
+      "hashPath": "aikernel.tools.inspectors.chathistoryscraper.0.4.0.nupkg.sha512"
+    },
+    "AIKernel.Tools.Inspectors.KernelClock/0.4.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-zkfgkFYy4/mSpGbf+Lzd2WymNnFhuVQmJZw8wR9rloT73C0W88fkJLjKE1o2u9nYunSOZoHol5A02KEDpin/wQ==",
+      "path": "aikernel.tools.inspectors.kernelclock/0.4.0",
+      "hashPath": "aikernel.tools.inspectors.kernelclock.0.4.0.nupkg.sha512"
+    },
+    "AIKernel.Tools.Inspectors.Vfs/0.4.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-9mayF4PKDpiZugFpEhFlD36V2GrcStA54B72eKkJzICdMGVBZDp3sYbIoJe5M/mQR4VhbmPJjzJ8n0CazIQbFg==",
+      "path": "aikernel.tools.inspectors.vfs/0.4.0",
+      "hashPath": "aikernel.tools.inspectors.vfs.0.4.0.nupkg.sha512"
+    },
+    "AIKernel.Tools.Instrumentation/0.4.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-s0miGPffSMt9wAjfRSv1kTzrsa2EnI9GKjOKZ9XydTaQMqUR6JPcKtoC8ligePRVadb1DgzotfINmX70QzDLXQ==",
+      "path": "aikernel.tools.instrumentation/0.4.0",
+      "hashPath": "aikernel.tools.instrumentation.0.4.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Configuration/10.0.8": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ehZcoPbjzWzS4XFvuz7R3V55SmpdkyMqFURLH3yXaN9NtXd9tR6CGB7pd49HYtCkenl+G7ctXSFLhNI08xLfRg==",
+      "path": "microsoft.extensions.configuration/10.0.8",
+      "hashPath": "microsoft.extensions.configuration.10.0.8.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Configuration.Binder/10.0.8": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-R3NN1X+kVu14uoxLEW6sBSQyhogDSbaOQzILnCtuXxBN4hx22AgjWPwZX6v/suERFkEDgU1lk12AglHTrUxhlw==",
+      "path": "microsoft.extensions.configuration.binder/10.0.8",
+      "hashPath": "microsoft.extensions.configuration.binder.10.0.8.nupkg.sha512"
+    },
+    "Microsoft.Extensions.DependencyInjection/10.0.8": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-daf62xHIrq8pnE709hgaZZN9tSam9TGGepWe1+bE6V3GEuVwJiMs6ib+38lfMCyAJAHiX0vapxBhsuMSV7U+cg==",
+      "path": "microsoft.extensions.dependencyinjection/10.0.8",
+      "hashPath": "microsoft.extensions.dependencyinjection.10.0.8.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Diagnostics/10.0.8": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-uduyw9d3Fi+sbredO5drA1S44AQS2FRNFyn72UmB2vmQIO1qaXprpp1U/2lYhYi8yFdVERfY9sy/pxw/qPOU9w==",
+      "path": "microsoft.extensions.diagnostics/10.0.8",
+      "hashPath": "microsoft.extensions.diagnostics.10.0.8.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Http/10.0.8": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-/9LU/KWJOrtZJB9ymPjcARDyjp679BvBA/aSncv2Kt84WlSKz767HtxHg8EFsu8n21BMLZi+5XxlkKbLwfn4iA==",
+      "path": "microsoft.extensions.http/10.0.8",
+      "hashPath": "microsoft.extensions.http.10.0.8.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Logging/10.0.8": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-K60JhWC2hN/Gi7TP68tBxSzk5ACWOs7lkmPzsfA8Bcf/IXTajujt2ORMf9rSMk1bsng6Lv4Y3fuxp3bm1+15ug==",
+      "path": "microsoft.extensions.logging/10.0.8",
+      "hashPath": "microsoft.extensions.logging.10.0.8.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Options.ConfigurationExtensions/10.0.8": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-VOapXeO3lhBH0zYoyAH7tjapuo4V5pTHlevPpiSHueEquAajqd5nF0mttm+h/uE/exwAEuM5s26SzOJtletE3w==",
+      "path": "microsoft.extensions.options.configurationextensions/10.0.8",
+      "hashPath": "microsoft.extensions.options.configurationextensions.10.0.8.nupkg.sha512"
+    },
+    "YamlDotNet/18.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ptHVgcYmLejGuWXV7RMFoEqFKYMXnieOlWLPzEslfDtzZ9ngMhjYwykfqjBN2+fMEAEyobozkj07lKEpR4dssA==",
+      "path": "yamldotnet/18.0.0",
+      "hashPath": "yamldotnet.18.0.0.nupkg.sha512"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+/AIKernel.Abstractions.dll
+/AIKernel.Common.dll
+/AIKernel.Core.dll
+/AIKernel.Dtos.dll
+/AIKernel.Enums.dll
+/AIKernel.Tools.Capability.RomStorage.dll
+/AIKernel.Tools.Inspectors.ChatHistoryScraper.dll
+/AIKernel.Tools.Inspectors.KernelClock.dll
+/AIKernel.Tools.Inspectors.Vfs.dll
+/AIKernel.Tools.Instrumentation.dll
+/ChatHistoryProvider.dll

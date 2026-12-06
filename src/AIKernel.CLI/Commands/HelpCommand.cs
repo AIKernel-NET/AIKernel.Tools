@@ -62,6 +62,9 @@ Examples:
   aik capabilities list
   aik exec run pipeline.json input.text=hello
   aik skills list --root ./skills
+  aik repo add <id> <https-catalog-url>
+  aik install [source/]<package>:<version|last>
+  aik packages | mounts | mount <installation-id> </path> | unmount <mount-id>
   aik install provider dynamic-pipeline
   aik providers list --dir ./providers
   aik providers capabilities --dir ./providers

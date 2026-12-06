@@ -1,20 +1,20 @@
 <Project>
   <PropertyGroup>
-    <TargetFramework>net10.0</TargetFramework>
+    <TargetFramework>net11.0</TargetFramework>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
 
-    <StablePackageVersion>0.3.0.1</StablePackageVersion>
+    <StablePackageVersion>0.4.0</StablePackageVersion>
     <EnablePackageValidation>true</EnablePackageValidation>
     <PackageValidationBaselineVersion>0.1.3</PackageValidationBaselineVersion>
-    <LocalPackageVersionPrefix>0.3.0.1</LocalPackageVersionPrefix>
+    <LocalPackageVersionPrefix>$(StablePackageVersion)</LocalPackageVersionPrefix>
     <LocalPackageBuildNumber Condition="'$(LocalPackageBuildNumber)' == ''">0</LocalPackageBuildNumber>
     <UseLocalPackageVersion Condition="'$(UseLocalPackageVersion)' == ''">false</UseLocalPackageVersion>
     <PackageVersion Condition="'$(UseLocalPackageVersion)' == 'true'">$(LocalPackageVersionPrefix)-dev$(LocalPackageBuildNumber)</PackageVersion>
     <PackageVersion Condition="'$(UseLocalPackageVersion)' != 'true'">$(StablePackageVersion)</PackageVersion>
     <Version>$(PackageVersion)</Version>
-    <AssemblyVersion>$(StablePackageVersion)</AssemblyVersion>
-    <FileVersion>$(StablePackageVersion)</FileVersion>
+    <AssemblyVersion>$(StablePackageVersion).0</AssemblyVersion>
+    <FileVersion>$(StablePackageVersion).0</FileVersion>
     <InformationalVersion>$(PackageVersion)</InformationalVersion>
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
 
@@ -29,8 +29,7 @@
     <PackageIcon>aikernel-logo128x128.png</PackageIcon>
     <Description>AIKernel.Tools package family v$(PackageVersion). Provides CLI, instrumentation, inspectors, ROM export, VFS inspection, kernel clock inspection, deterministic debugging support, and synchronized Python wrapper support for AIKernel semantic runtime workflows.</Description>
     <PackageReleaseNotes>
-      AIKernel.Tools package family v$(PackageVersion) - Release build aligned with AIKernel.NET contract packages v0.1.3, AIKernel.Core v0.1.3, AIKernel.Providers v0.1.3, synchronized Python wrapper package aikernel-tools v0.1.3, and local development package outputs using 0.1.3-dev{build-number}.
-    </PackageReleaseNotes>
+      Version $(PackageVersion) targets .NET 11.</PackageReleaseNotes>
 
     <AIKernelPackageVersion Condition="'$(UseLocalPackageVersion)' == 'true'">[$(LocalPackageVersionPrefix)-dev$(LocalPackageBuildNumber)]</AIKernelPackageVersion>
     <AIKernelPackageVersion Condition="'$(UseLocalPackageVersion)' != 'true'">[$(StablePackageVersion)]</AIKernelPackageVersion>

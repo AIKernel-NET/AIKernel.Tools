@@ -1,0 +1,82 @@
+{
+  "module": "aikernel_tools",
+  "assemblies": [
+    {
+      "package": "aikernel.abstractions",
+      "version": "0.4.0",
+      "member": "lib/net11.0/AIKernel.Abstractions.dll",
+      "packageSha256": "6cb5f9337b18a7cd54bfdba3210f62ba68889f4f421cdc2785f3af6ee02dba93",
+      "sha256": "3ae873024d38558bc0752a269b13f32f4efd92aa4fa852a3b3b1a159d933469e"
+    },
+    {
+      "package": "aikernel.common",
+      "version": "0.4.0",
+      "member": "lib/net11.0/AIKernel.Common.dll",
+      "packageSha256": "113b9e768985e3f3774505dbf2fbc54a58047d28a05935c13a5aebdd9e32a278",
+      "sha256": "9d4f57b03ae67ee579e2af6083d2a919e574fa18f5abf66356653e9900b1ca22"
+    },
+    {
+      "package": "aikernel.core",
+      "version": "0.4.0",
+      "member": "lib/net11.0/AIKernel.Core.dll",
+      "packageSha256": "b7b9c28297e1fe328f22b5f441c285889a606e14b6eb6f0a294c58824552dc9b",
+      "sha256": "d2cf7f718c8ef6aed576ea4651db9fcedb72389a8542b40425e97067d7087c89"
+    },
+    {
+      "package": "aikernel.dtos",
+      "version": "0.4.0",
+      "member": "lib/net11.0/AIKernel.Dtos.dll",
+      "packageSha256": "d566f533fc83be2c5242f4913372e4219206995132360eee8bfa7dd170d41c95",
+      "sha256": "4e96a87db0f451f076874c90586d39ff28b378a1288e21664939d4fe5414d7b4"
+    },
+    {
+      "package": "aikernel.enums",
+      "version": "0.4.0",
+      "member": "lib/net11.0/AIKernel.Enums.dll",
+      "packageSha256": "24946e905f1d552e4e8a5eef4684c0db5b0de2198c787a973fde6afe4d2acbe6",
+      "sha256": "e16423b0e939a2de05dbc01ae69c734ae3ec7725add3975c410700bd6949e5c2"
+    },
+    {
+      "package": "aikernel.providers.chathistory",
+      "version": "0.4.0",
+      "member": "lib/net11.0/ChatHistoryProvider.dll",
+      "packageSha256": "178c000b2de8023a164d9cae207a4491192b24513315990b767163ba111955f5",
+      "sha256": "f2b2d7f0944373c58a9abe6424876adb9cd7de5bba303b03676c10490d363afd"
+    },
+    {
+      "package": "aikernel.tools.capability.romstorage",
+      "version": "0.4.0",
+      "member": "lib/net11.0/AIKernel.Tools.Capability.RomStorage.dll",
+      "packageSha256": "4cce63814f208c576813d7a1d05341591bd1f7d538d03431ca6f1d6a25996237",
+      "sha256": "8e1e233ead9350b319336dcc0bf71f0196ad9405e92290ca0962469803004854"
+    },
+    {
+      "package": "aikernel.tools.inspectors.chathistoryscraper",
+      "version": "0.4.0",
+      "member": "lib/net11.0/AIKernel.Tools.Inspectors.ChatHistoryScraper.dll",
+      "packageSha256": "ca314058fe078daf0ed553e809a758ff167e633116b29d8c1cafad024ca502d1",
+      "sha256": "174913c5728023d7fbefed0ae58038e3b120b12a44933f953072ef342efa534e"
+    },
+    {
+      "package": "aikernel.tools.inspectors.kernelclock",
+      "version": "0.4.0",
+      "member": "lib/net11.0/AIKernel.Tools.Inspectors.KernelClock.dll",
+      "packageSha256": "b72e3a4fd987c08bfcd567da6b5a8c6e4e29eae347493c8c9768dccea193fe42",
+      "sha256": "77427541a48aaaa8df522371328fa411f45f90e9314cc2fd5a13510e8301d437"
+    },
+    {
+      "package": "aikernel.tools.inspectors.vfs",
+      "version": "0.4.0",
+      "member": "lib/net11.0/AIKernel.Tools.Inspectors.Vfs.dll",
+      "packageSha256": "f6d83c139a607dfbe4abb5660e5b132834fbea12f7b13b8807a9bf3e629148b5",
+      "sha256": "833cf1faa3f3b192578b5597bfeb28c8273fe0efe36526e736419174369866fa"
+    },
+    {
+      "package": "aikernel.tools.instrumentation",
+      "version": "0.4.0",
+      "member": "lib/net11.0/AIKernel.Tools.Instrumentation.dll",
+      "packageSha256": "9258db21b187d552b23ba77600cf229b8b255df16eb053e29e0ae68ea4cda621",
+      "sha256": "c24e77eb71cf95354cccb7dd80912b33533f62c05aeb0bf24f811fd0d020c2b4"
+    }
+  ]
+}

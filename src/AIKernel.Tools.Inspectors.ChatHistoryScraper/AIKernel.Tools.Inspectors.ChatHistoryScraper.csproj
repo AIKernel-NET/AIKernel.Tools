@@ -5,8 +5,8 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="AIKernel.Common" Version="[$(AIKernelCorePackageVersion)]" />
-    <PackageReference Include="AIKernel.Providers.ChatHistory" Version="[$(AIKernelProviderPackageVersion)]" />
+    <PackageReference Include="AIKernel.Common" Version="[0.4.0]" />
+    <PackageReference Include="AIKernel.Providers.ChatHistory" Version="[0.4.0]" />
   </ItemGroup>
 
 </Project>

@@ -21,14 +21,17 @@ public static class Program
         var command = args[0].ToLowerInvariant();
         var rest = args.Skip(1).ToArray();
 
-        if (command == "exec")
+        var productPackage = command is "repo" or "packages" or "mount" or "mounts" or "unmount" or "remove"
+            || command == "install" && rest.Length > 0 && rest[0] is not ("provider" or "help" or "--help" or "-h");
+        if (command == "exec" || productPackage)
         {
             using var cancellation = new CancellationTokenSource();
             ConsoleCancelEventHandler cancel = (_, e) => { e.Cancel = true; cancellation.Cancel(); };
             Console.CancelKeyPress += cancel;
             try
             {
-                var code = await ExecCommand.RunAsync(rest, cancellation.Token).ConfigureAwait(false);
+                var code = productPackage ? await ProductPackageCommand.Run(command, rest, cancellation.Token).ConfigureAwait(false)
+                    : await ExecCommand.RunAsync(rest, cancellation.Token).ConfigureAwait(false);
                 return cancellation.IsCancellationRequested ? 130 : code;
             }
             catch (OperationCanceledException) when (cancellation.IsCancellationRequested) { return 130; }

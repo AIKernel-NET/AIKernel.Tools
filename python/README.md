@@ -63,3 +63,5 @@ while the implementation stays in the configured tooling runtime.
 The wheel bundles `AIKernel.Tools.Instrumentation.dll`,
 `AIKernel.Tools.Capability.RomStorage.dll`, inspector assemblies, AIKernel.NET
 contract assemblies, AIKernel.Core dependencies, and `ChatHistoryProvider.dll`.
+
+When building from a Git checkout, the first build restores the managed assemblies from NuGet.org and verifies their SHA-256 hashes. To run tests directly from the checkout, run `python restore_managed.py` in this directory first. Published wheels and source distributions contain the assemblies.
