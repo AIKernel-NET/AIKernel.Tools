@@ -2,9 +2,7 @@
 
 The [aik CLI 0.4.0](https://www.nuget.org/packages/AIKernel.Tools.CLI/0.4.0) runs on .NET 11. See [signed catalog setup, installation and mounting](https://aikernel.net/en/guides/0-4-0/#operator), and [Monolith configuration](https://aikernel.net/en/guides/0-4-0/#mcp).
 
-## Earlier release documentation
-
-`AIKernel.Kernel` 0.3.0.1 bundles the CUDA Driver for Windows x64 and Linux x64. The NVIDIA driver is its only native runtime prerequisite. Verify it with `aik gpu verify-native --provider cuda-driver`. See the [verification guide](docs/cli/cuda-driver-verification.md).
+`AIKernel.Kernel` 0.4.0 bundles the CUDA Driver for Windows x64 and Linux x64. See [Operational CLI Commands](#operational-cli-commands) to verify the native library.
 
 [日本語 README](README-ja.md)
 
@@ -18,10 +16,7 @@ It provides CLI operations, replay, inspectors, canonical formatting, and
 operator workflows that can be installed beside an AIOS distribution and
 removed from hosts that do not need diagnostics.
 
-AIKernel also provides an official AIOS distribution, codenamed
-**AIKernel.Monolith**. Monolith has begun development as the standard AIOS that
-integrates semantic runtime, capability graph, governance, and observability
-after the 0.1.x SDK line stabilizes.
+Install the [AIKernel.Monolith 0.0.0 preview for Linux x64](https://aikernel.net/en/guides/0-4-0/monolith/) from the official signed catalog using aik CLI 0.4.0.
 
 ## Purpose
 
@@ -72,7 +67,7 @@ Release notes:
 Install the CLI tool, then run the four smallest checks:
 
 ```bash
-dotnet tool install -g AIKernel.Tools.CLI --version 0.3.0.1
+dotnet tool install -g AIKernel.Tools.CLI --version 0.4.0
 
 aik runtime ping
 aik system info
@@ -238,9 +233,8 @@ aik providers invoke openai.chat chat.completion --dir ./providers prompt=hello
 aik gpu list
 aik gpu verify
 aik gpu pending
-aik gpu verify-native --provider dawn --package AIKernel.Dawn.Provider.0.1.3-dev1.nupkg
-aik gpu verify-native --provider cuda-driver --package AIKernel.Kernel.0.1.4.nupkg
-aik gpu verify-native --provider cuda-driver --library <native-library>
+aik gpu verify-native --provider dawn --package AIKernel.Dawn.Provider.0.4.0.nupkg
+aik gpu verify-native --provider cuda-driver --library runtimes/win-x64/native/aikernel_cuda_driver.dll
 aik gpu run vector-add --a a.bin --b b.bin
 aik run sample
 aik ps
@@ -264,7 +258,7 @@ canonical lane, including the browser/Doom live GPU verification.
 `aik gpu verify-native --provider dawn` validates DawnCore package runtime
 assets and, when a native library is supplied, the `InitializeDawnNative` /
 `aikernel_dawn_dispatch` exports and staged CPU-fallback ABI state.
-Use `--package` to verify the bundled CUDA assets and `--library` to verify the native ABI.
+Run the CUDA Driver command above from the extracted `AIKernel.Kernel` 0.4.0 package directory. On Windows x64 it verifies the DLL exports and a host-side softmax calculation. The Linux x64 library is `runtimes/linux-x64/native/libaikernel_cuda_driver.so`. The CUDA Driver `--package` check in aik 0.4.0 looks for the old `lib/net10.0` path and exits with code 1 for the current `lib/net11.0` package.
 
 For a local canonical v0.1.3 GPU lane smoke that chains the Tools, Wasm,
 and Dawn package/native checks, run:
@@ -307,23 +301,23 @@ manifest looks like this:
 For the CLI:
 
 ```bash
-dotnet tool install -g AIKernel.Tools.CLI --version 0.3.0.1
+dotnet tool install -g AIKernel.Tools.CLI --version 0.4.0
 ```
 
 For .NET hosts:
 
 ```bash
-dotnet add package AIKernel.Tools.Instrumentation --version 0.3.0.1
-dotnet add package AIKernel.Tools.Capability.RomStorage --version 0.3.0.1
-dotnet add package AIKernel.Tools.Inspectors.ChatHistoryScraper --version 0.3.0.1
-dotnet add package AIKernel.Tools.Inspectors.KernelClock --version 0.3.0.1
-dotnet add package AIKernel.Tools.Inspectors.Vfs --version 0.3.0.1
+dotnet add package AIKernel.Tools.Instrumentation --version 0.4.0
+dotnet add package AIKernel.Tools.Capability.RomStorage --version 0.4.0
+dotnet add package AIKernel.Tools.Inspectors.ChatHistoryScraper --version 0.4.0
+dotnet add package AIKernel.Tools.Inspectors.KernelClock --version 0.4.0
+dotnet add package AIKernel.Tools.Inspectors.Vfs --version 0.4.0
 ```
 
-For Python hosts:
+Run this in a virtual environment with Python 3.11 or later.
 
 ```bash
-pip install aikernel-tools
+python -m pip install aikernel-tools==0.4.0
 ```
 
 Import the Python module as `aikernel_tools`:

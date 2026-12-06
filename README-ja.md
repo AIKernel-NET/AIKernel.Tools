@@ -2,9 +2,7 @@
 
 現行の [aik CLI 0.4.0](https://www.nuget.org/packages/AIKernel.Tools.CLI/0.4.0) は.NET 11で動作します。[署名付きカタログの登録・導入・マウント](https://aikernel.net/guides/0-4-0/#operator)と[Monolithの設定](https://aikernel.net/guides/0-4-0/#mcp)を参照してください。
 
-## 以前のリリース向けの資料
-
-`AIKernel.Kernel` 0.3.0.1 は Windows x64 と Linux x64 向けの CUDA Driver を同梱します。実行時に必要なネイティブ依存は NVIDIA ドライバのみです。[検証手順](docs/cli/cuda-driver-verification.md)では `aik gpu verify-native --provider cuda-driver` を使います。
+`AIKernel.Kernel` 0.4.0 は Windows x64 と Linux x64 向けの CUDA Driver を同梱します。ネイティブライブラリの検証方法は[操作コマンド](#operational-cli-commands)をご覧ください。
 
 [English README](README.md)
 
@@ -17,9 +15,7 @@ AIOS SDK において、AIKernel.Tools は observability / instrumentation layer
 CLI operation、replay、inspector、canonical formatting、operator workflow を提供し、
 diagnostics が不要な host からは安全に外せる補助層として AIOS distribution に並走します。
 
-AIKernel には、公式 AIOS ディストリビューションである **AIKernel.Monolith** もあります。
-Monolith は 0.1.x 系 SDK の安定化後に、semantic runtime、capability graph、
-governance、observability を統合する標準 AIOS として開発が開始されています。
+Linux x64 向けの [AIKernel.Monolith 0.0.0 プレビュー](https://aikernel.net/guides/0-4-0/monolith/) は、aik CLI 0.4.0 で公式の署名付きカタログから導入できます。
 
 ## 目的
 
@@ -52,7 +48,7 @@ AIKernel.Control、provider-specific driver は AIKernel.Providers が所有し�
 CLI tool を install し、最小の 4 つの check を実行します。
 
 ```bash
-dotnet tool install -g AIKernel.Tools.CLI --version 0.3.0.1
+dotnet tool install -g AIKernel.Tools.CLI --version 0.4.0
 
 aik runtime ping
 aik system info
@@ -206,9 +202,8 @@ aik providers invoke openai.chat chat.completion --dir ./providers prompt=hello
 aik gpu list
 aik gpu verify
 aik gpu pending
-aik gpu verify-native --provider dawn --package AIKernel.Dawn.Provider.0.1.3-dev1.nupkg
-aik gpu verify-native --provider cuda-driver --package AIKernel.Kernel.0.1.4.nupkg
-aik gpu verify-native --provider cuda-driver --library <native-library>
+aik gpu verify-native --provider dawn --package AIKernel.Dawn.Provider.0.4.0.nupkg
+aik gpu verify-native --provider cuda-driver --library runtimes/win-x64/native/aikernel_cuda_driver.dll
 aik gpu run vector-add --a a.bin --b b.bin
 aik run sample
 aik ps
@@ -232,7 +227,7 @@ browser/Doom の実機 GPU 検証などを確認できます。
 `aik gpu verify-native --provider dawn` は DawnCore package runtime asset と、
 native library を指定した場合の `InitializeDawnNative` / `aikernel_dawn_dispatch`
 export、および staged CPU fallback ABI state を検証します。
-CUDA Driver の同梱ファイルは `--package`、ネイティブ ABI は `--library` で確認できます。
+上の CUDA Driver コマンドは `AIKernel.Kernel` 0.4.0 を展開したディレクトリで実行します。Windows x64 では DLL の ABI とホスト上の softmax を検証できます。Linux x64 の同梱ライブラリは `runtimes/linux-x64/native/libaikernel_cuda_driver.so` です。aik 0.4.0 の CUDA Driver 用 `--package` は旧 `lib/net10.0` を探すため、`lib/net11.0` の現行パッケージでは終了コード 1 を返します。
 
 Tools、Wasm、Dawn のパッケージとネイティブ検証を行う local canonical
 v0.1.3 GPU lane smoke は次で実行できます。
@@ -274,23 +269,23 @@ external provider は deterministic な manifest file から load されます�
 .NET CLI tool として install する場合:
 
 ```bash
-dotnet tool install -g AIKernel.Tools.CLI --version 0.3.0.1
+dotnet tool install -g AIKernel.Tools.CLI --version 0.4.0
 ```
 
 .NET host では NuGet package を使用します。
 
 ```bash
-dotnet add package AIKernel.Tools.Instrumentation --version 0.3.0.1
-dotnet add package AIKernel.Tools.Capability.RomStorage --version 0.3.0.1
-dotnet add package AIKernel.Tools.Inspectors.ChatHistoryScraper --version 0.3.0.1
-dotnet add package AIKernel.Tools.Inspectors.KernelClock --version 0.3.0.1
-dotnet add package AIKernel.Tools.Inspectors.Vfs --version 0.3.0.1
+dotnet add package AIKernel.Tools.Instrumentation --version 0.4.0
+dotnet add package AIKernel.Tools.Capability.RomStorage --version 0.4.0
+dotnet add package AIKernel.Tools.Inspectors.ChatHistoryScraper --version 0.4.0
+dotnet add package AIKernel.Tools.Inspectors.KernelClock --version 0.4.0
+dotnet add package AIKernel.Tools.Inspectors.Vfs --version 0.4.0
 ```
 
-Python host では PyPI package を使用します。
+Python 3.11 以上の仮想環境で実行します。
 
 ```bash
-pip install aikernel-tools
+python -m pip install aikernel-tools==0.4.0
 ```
 
 Python module は `aikernel_tools` として import します。
