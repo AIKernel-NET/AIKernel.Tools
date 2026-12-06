@@ -1,6 +1,8 @@
 # AIKernel.Tools
 
-The current Tools packages and the [`aik` CLI](https://www.nuget.org/packages/AIKernel.Tools.CLI/0.3.0.1) are `0.3.0.1`.
+The [aik CLI 0.4.0](https://www.nuget.org/packages/AIKernel.Tools.CLI/0.4.0) runs on .NET 11. See [signed catalog setup, installation and mounting](https://aikernel.net/en/guides/0-4-0/#operator), and [Monolith configuration](https://aikernel.net/en/guides/0-4-0/#mcp).
+
+## Earlier release documentation
 
 `AIKernel.Kernel` 0.3.0.1 bundles the CUDA Driver for Windows x64 and Linux x64. The NVIDIA driver is its only native runtime prerequisite. Verify it with `aik gpu verify-native --provider cuda-driver`. See the [verification guide](docs/cli/cuda-driver-verification.md).
 

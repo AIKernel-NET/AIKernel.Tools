@@ -1,6 +1,8 @@
 # AIKernel.Tools
 
-Toolsの現行パッケージと [`aik` CLI](https://www.nuget.org/packages/AIKernel.Tools.CLI/0.3.0.1) は `0.3.0.1` です。
+現行の [aik CLI 0.4.0](https://www.nuget.org/packages/AIKernel.Tools.CLI/0.4.0) は.NET 11で動作します。[署名付きカタログの登録・導入・マウント](https://aikernel.net/guides/0-4-0/#operator)と[Monolithの設定](https://aikernel.net/guides/0-4-0/#mcp)を参照してください。
+
+## 以前のリリース向けの資料
 
 `AIKernel.Kernel` 0.3.0.1 は Windows x64 と Linux x64 向けの CUDA Driver を同梱します。実行時に必要なネイティブ依存は NVIDIA ドライバのみです。[検証手順](docs/cli/cuda-driver-verification.md)では `aik gpu verify-native --provider cuda-driver` を使います。
 
